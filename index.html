@@ -1,0 +1,509 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jenelyn M. Arnado | Portfolio</title>
+    <link rel="stylesheet" href="style.css.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">JENELYN<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" type="button">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- HOME / IMAGE CAROUSEL -->
+    <section class="image-carrousel" id="home">
+
+        <div class="image-carrousel-slides">
+
+            <div class="image-carrousel-slide active"
+                style="background-image: url('images/bg2.jpg')">
+            </div>
+
+            <div class="image-carrousel-slide"
+                style="background-image: url('images/bg3.jpg')">
+            </div>
+
+            <div class="image-carrousel-slide"
+                style="background-image: url('images/bg4.jpg')">
+            </div>
+
+        </div>
+
+        <div class="image-carrousel-overlay"></div>
+
+        <div class="image-carrousel-content">
+
+            <div class="image-carrousel-text">
+
+                <h3>Hello, I'm</h3>
+                <h1>Jenelyn M. Arnado</h1>
+                <h2>Computer Science Student</h2>
+
+                <p>
+                    Welcome to my personal portfolio! I am passionate
+                    about programming, technology, and web development.
+                    I enjoy learning new skills, creating meaningful
+                    projects that can help other people, and listening
+                    to music that inspires me along the way.
+                </p>
+
+                <div class="image-carrousel-buttons">
+                    <a href="#projects" class="btn">My Projects</a>
+                    <a href="#contact" class="btn outline">Contact Me</a>
+                </div>
+
+            </div>
+
+            <!-- PROFILE PICTURE -->
+            <div class="image-carrousel-image">
+                <img src="images/im1.jpg" alt="Jenelyn profile portrait">
+            </div>
+
+        </div>
+
+        <!-- PREVIOUS ARROW -->
+        <button class="image-carrousel-prev" id="previousImage" type="button">
+            ❮
+        </button>
+
+        <!-- NEXT ARROW -->
+        <button class="image-carrousel-next" id="nextImage" type="button">
+            ❯
+        </button>
+
+        <!-- CAROUSEL DOTS -->
+        <div class="image-carrousel-dots">
+
+            <button class="image-carrousel-dot active"
+                data-slide="0" type="button"
+                aria-label="Slide 1"></button>
+
+            <button class="image-carrousel-dot"
+                data-slide="1" type="button"
+                aria-label="Slide 2"></button>
+
+            <button class="image-carrousel-dot"
+                data-slide="2" type="button"
+                aria-label="Slide 3"></button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="section skills" id="skills">
+
+        <div class="creative-skills">
+
+            <div class="skills-heading">
+
+                <span class="skills-label">A LITTLE ABOUT WHAT I DO ✳</span>
+
+                <h2>My Creative<br><span>Side of Tech.</span></h2>
+
+                <p>
+                    Exploring ideas, learning new technologies,
+                    expressing creativity through music,
+                    and turning creativity into something meaningful.
+                </p>
+
+                <div class="skills-footer">
+                    ✦ Curiosity leads to creativity.
+                </div>
+
+            </div>
+
+            <div class="creative-skills-grid">
+
+                <div class="creative-card html-card">
+                    <span class="card-number">01 / STRUCTURE</span>
+                    <div class="card-symbol">&lt;/&gt;</div>
+                    <h3>HTML</h3>
+                    <p>Building the foundation of websites.</p>
+                    <span class="card-tag">WEB DEVELOPMENT</span>
+                </div>
+
+                <div class="creative-card guitar-card">
+                    <span class="card-number">02 / MUSIC</span>
+                    <div class="card-symbol">♫</div>
+                    <h3>Guitar</h3>
+                    <p>Exploring music through creativity and melodies.</p>
+                    <span class="card-tag">MUSIC & CREATIVITY</span>
+                </div>
+
+                <div class="creative-card js-card">
+                    <span class="card-number">03 / INTERACTION</span>
+                    <div class="card-symbol">{ }</div>
+                    <h3>JavaScript</h3>
+                    <p>Making websites interactive and dynamic.</p>
+                    <span class="card-tag">WEB INTERACTIVITY</span>
+                </div>
+
+                <div class="creative-card python-card">
+                    <span class="card-number">04 / LOGIC</span>
+                    <div class="card-symbol">⌘</div>
+                    <h3>Python</h3>
+                    <p>Exploring programming and problem solving.</p>
+                    <span class="card-tag">PROGRAMMING</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="section projects" id="projects">
+
+        <div class="projects-wrapper">
+
+            <div class="projects-heading">
+
+                <div>
+                    <span class="projects-label">03 — MY WORK</span>
+                    <h2>Things I've <span>Created.</span></h2>
+                </div>
+
+                <p>
+                    A collection of ideas, experiments, and projects
+                    from my journey of learning and exploring technology.
+                </p>
+
+            </div>
+
+            <div class="projects-container">
+
+                <!-- PROJECT 01 -->
+                <div class="project-card">
+
+                    <div class="project-visual">
+                        <img src="images/bg7.jpg"
+                            alt="Personal portfolio website">
+
+                        <span class="project-number">01</span>
+
+                        <div class="project-overlay">
+                            <span>PERSONAL WEBSITE</span>
+                            <h3>My Portfolio</h3>
+                        </div>
+                    </div>
+
+                    <div class="project-info">
+
+                        <div class="project-title-row">
+                            <h3>Personal Portfolio</h3>
+                            <span class="project-arrow">↗</span>
+                        </div>
+
+                        <p>
+                            A personal website designed to showcase my
+                            background, skills, interests, and projects.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- PROJECT 02 -->
+                <div class="project-card">
+
+                    <div class="project-visual">
+                        <img src="images/bg6.jpg"
+                            alt="Weather simulation project">
+
+                        <span class="project-number">02</span>
+
+                        <div class="project-overlay">
+                            <span>INTERACTIVE SIMULATION</span>
+                            <h3>WeatherSim</h3>
+                        </div>
+                    </div>
+
+                    <div class="project-info">
+
+                        <div class="project-title-row">
+                            <h3>Weather Simulation</h3>
+                            <span class="project-arrow">↗</span>
+                        </div>
+
+                        <p>
+                            An interactive 2D simulation that presents
+                            different weather conditions through visuals
+                            and user interaction.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>JavaScript</span>
+                            <span>2D Simulation</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- PROJECT 03 -->
+                <div class="project-card">
+
+                    <div class="project-visual">
+                        <img src="images/bg5.jpg"
+                            alt="AirDraw project">
+
+                        <span class="project-number">03</span>
+
+                        <div class="project-overlay">
+                            <span>COMPUTER VISION</span>
+                            <h3>AirDraw</h3>
+                        </div>
+                    </div>
+
+                    <div class="project-info">
+
+                        <div class="project-title-row">
+                            <h3>AirDraw</h3>
+                            <span class="project-arrow">↗</span>
+                        </div>
+
+                        <p>
+                            A hand gesture drawing application that uses
+                            computer vision to turn hand movements
+                            into digital drawings.
+                        </p>
+
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>OpenCV</span>
+                            <span>MediaPipe</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="projects-bottom">
+                <span>LEARNING • BUILDING • CREATING</span>
+                <span>MORE IDEAS TO COME ✳</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT ME SECTION -->
+    <section class="section about" id="about">
+
+        <div class="about-creative">
+
+            <div class="about-heading">
+
+                <h2>About
+                    <span>Me</span>
+                </h2>
+
+                <p class="about-intro">
+                    Hi, I'm Jenelyn! A Computer Science student
+                    who loves exploring technology while embracing
+                    my creative side.
+                </p>
+
+                <a href="#contact" class="connect-btn">
+                    Let's Connect ↗
+                </a>
+
+                <div class="about-interests">
+
+                    <span class="about-card-label">THINGS I ENJOY</span>
+
+                    <div class="about-interest-tags">
+                        <span>⌘ Programming</span>
+                        <span>♫ Music</span>
+                        <span>♩ Guitar</span>
+                        <span>✳ Creativity</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="about-details">
+
+                <!-- PROFILE CARD WITHOUT PICTURE -->
+                <div class="about-profile-card">
+
+                    <div class="about-profile-text">
+                        <span>HELLO, IT'S ME</span>
+                        <h3>Jenelyn M. Arnado</h3>
+                        <p>Computer Science Student</p>
+                    </div>
+
+                    <div class="about-profile-decoration">✳</div>
+
+                </div>
+
+                <!-- MY STORY -->
+                <div class="about-story-card">
+
+                    <span class="about-card-label">A LITTLE ABOUT ME</span>
+
+                    <p>
+                        Beyond programming, I find inspiration
+                        in music, creativity, and discovering
+                        new things. I enjoy combining it to
+                        create something meaningful.
+                    </p>
+
+                    <p>
+                        Outside of technology, I enjoy music and
+                        exploring my interest in playing guitar.
+                        I believe inspiration can come from
+                        different things around us.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+<section class="section contact" id="contact">
+
+    <div class="contact-wrapper">
+
+        <!-- CONTACT HEADING -->
+        <div class="contact-heading">
+            <span class="contact-label">05 — GET IN TOUCH</span>
+
+            <h2>
+                Let's create<br>
+                something <span>meaningful.</span>
+            </h2>
+
+            <p>
+                Have an idea, a project, or just want to say hello?
+                I'd love to hear from you!
+            </p>
+        </div>
+
+        <!-- CONTACT CONTENT -->
+        <div class="contact-content">
+
+            <!-- LEFT CARD -->
+            <div class="contact-intro-card">
+                <span class="contact-icon">✳</span>
+
+            </div>
+
+            <!-- RIGHT CARD: CONTACT FORM -->
+            <div class="contact-card contact-form-card">
+
+                <h3>Send Me a Message</h3>
+
+                <p>I'd love to hear from you!</p>
+
+                <form action="#" method="POST" class="contact-form">
+
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            placeholder="Write your message here..."
+                            rows="5"
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="contact-button">
+                        Send Message <span>↗</span>
+                    </button>
+
+                </form>
+            </div>
+
+        </div>
+
+        <!-- BOTTOM TEXT -->
+        <div class="contact-bottom">
+            <span>THANK YOU FOR VISITING MY PORTFOLIO</span>
+            <span>MADE WITH CREATIVITY ♡</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>JENELYN M. ARNADO</h3>
+
+        <p>
+            © 2026 Jenelyn M. Arnado. All Rights Reserved.
+        </p>
+
+        <a href="#home">Back to Top ↑</a>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
